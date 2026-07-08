@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+
+  --font-display: "Playfair Display", "Georgia", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Cheezistaan — elegant espresso & gold restaurant palette */
+  --background: oklch(0.16 0.018 55);
+  --foreground: oklch(0.96 0.02 80);
+
+  --card: oklch(0.205 0.02 50);
+  --card-foreground: oklch(0.96 0.02 80);
+
+  --popover: oklch(0.205 0.02 50);
+  --popover-foreground: oklch(0.96 0.02 80);
+
+  /* warm gold primary */
+  --primary: oklch(0.8 0.15 78);
+  --primary-foreground: oklch(0.16 0.02 55);
+
+  --secondary: oklch(0.26 0.02 55);
+  --secondary-foreground: oklch(0.96 0.02 80);
+
+  --muted: oklch(0.24 0.016 55);
+  --muted-foreground: oklch(0.72 0.03 70);
+
+  --accent: oklch(0.62 0.19 35);
+  --accent-foreground: oklch(0.98 0.01 80);
+
+  --destructive: oklch(0.6 0.24 27);
+  --destructive-foreground: oklch(0.98 0.01 80);
+
+  --border: oklch(0.3 0.02 55 / 0.6);
+  --input: oklch(0.26 0.02 55);
+  --ring: oklch(0.8 0.15 78);
+
+  --flame: oklch(0.72 0.18 55);
+  --ember: oklch(0.58 0.22 30);
+  --cream: oklch(0.95 0.03 85);
+
+  --gradient-flame: linear-gradient(135deg, oklch(0.82 0.15 80), oklch(0.62 0.19 35));
+  --gradient-hero: radial-gradient(ellipse at 20% 10%, oklch(0.3 0.06 60 / 0.55), transparent 60%),
+                   radial-gradient(ellipse at 85% 75%, oklch(0.24 0.08 35 / 0.5), transparent 60%);
+  --shadow-glow: 0 25px 70px -25px oklch(0.8 0.15 78 / 0.45);
+  --shadow-card: 0 12px 32px -18px oklch(0 0 0 / 0.65);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: 0.005em;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+/* subtle scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 999px; }
+
+.text-gradient-flame {
+  background: var(--gradient-flame);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-gradient-flame {
+  background: var(--gradient-flame);
+}
+
+.shadow-glow {
+  box-shadow: var(--shadow-glow);
+}
+
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+.bg-hero-radial {
+  background: var(--gradient-hero);
+}
+
+.glass {
+  background: color-mix(in oklch, var(--card) 70%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
