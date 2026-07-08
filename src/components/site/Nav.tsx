@@ -1,5 +1,5 @@
 import { NavLink, Link } from "react-router-dom";
-import { Flame, Menu as MenuIcon, ShoppingBag, X } from "lucide-react";
+import { Pizza, Menu as MenuIcon, ShoppingBag, X } from "lucide-react";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useCart } from "@/hooks/useCart";
@@ -16,14 +16,14 @@ export function Nav() {
   const [open, setOpen] = useState(false);
   const [cartOpen, setCartOpen] = useState(false);
   const { count } = useCart();
-
+                                                            
   return (
     <>
       <header className="fixed top-0 inset-x-0 z-40 glass border-b border-border/60">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2 group">
             <span className="grid place-items-center h-9 w-9 rounded-xl bg-gradient-flame shadow-glow transition-transform group-hover:scale-105">
-              <Flame className="h-5 w-5 text-primary-foreground" />
+              <Pizza className="h-5 w-5 text-primary-foreground" />
             </span>
             <span className="font-display text-2xl tracking-wide">
               Cheezi<span className="text-gradient-flame">staan</span>

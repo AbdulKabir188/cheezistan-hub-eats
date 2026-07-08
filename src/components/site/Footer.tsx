@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Flame, MapPin, Phone, Clock } from "lucide-react";
+import { Pizza, MapPin, Phone, Clock } from "lucide-react";
 import { BUSINESS } from "@/data/menu";
 
 export function Footer() {
@@ -9,7 +9,7 @@ export function Footer() {
         <div className="md:col-span-2">
           <div className="flex items-center gap-2">
             <span className="grid place-items-center h-9 w-9 rounded-xl bg-gradient-flame">
-              <Flame className="h-5 w-5 text-primary-foreground" />
+              <Pizza className="h-5 w-5 text-primary-foreground" />
             </span>
             <span className="font-display text-2xl tracking-wide">
               Cheezi<span className="text-gradient-flame">staan</span>
